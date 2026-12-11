@@ -1,0 +1,19 @@
+@media (max-width:960px){
+ .search-card{grid-template-columns:1fr 1fr;}
+ .search-card .swap{justify-self:center;grid-column:1/-1;order:0}
+ .search-card .btn{grid-column:1/-1}
+ .grid3c{grid-template-columns:1fr}
+ .booking-layout{grid-template-columns:1fr!important}
+ .sticky{position:static!important}
+}
+@media (max-width:760px){
+ .burger{display:block}
+ .nav-in{flex-wrap:wrap;height:auto;padding:10px 16px}
+ .nav-links,.nav-right{display:none;width:100%;flex-direction:column;align-items:stretch;margin:0}
+ .nav-links.open,.nav-right.open{display:flex}
+ .hero h1{font-size:1.8rem}
+ .search-card{grid-template-columns:1fr}
+ .tc-route b{font-size:1.15rem}
+ .bc-grid{grid-template-columns:1fr 1fr}
+ .grid3,.grid2,.trip-grid{grid-template-columns:1fr!important}
+}

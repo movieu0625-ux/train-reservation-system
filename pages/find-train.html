@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Find Train | RailEase Demo</title>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/responsive.css"></head>
+<body data-base="../" data-page="find-train" data-auth="0"><header id="navbar" class="nav"></header><main>
+<div class="container page"><h1>Find Train</h1>
+<form id="searchForm" class="search-card" novalidate>
+  <div class="field suggest-wrap"><label for="from">From</label><input id="from" autocomplete="off" placeholder="Station name or code"><ul class="suggest" id="fromList"></ul></div>
+  <button type="button" id="swapBtn" class="swap" aria-label="Swap stations">⇄</button>
+  <div class="field suggest-wrap"><label for="to">To</label><input id="to" autocomplete="off" placeholder="Station name or code"><ul class="suggest" id="toList"></ul></div>
+  <div class="field"><label for="date">Journey date</label><input type="date" id="date"></div>
+  <button class="btn btn-primary" type="submit">Search Trains</button>
+</form>
+<p id="summary" class="muted" aria-live="polite"></p><div class="notice">Sample trains for demonstration. Not live Indian Railways data.</div><div id="results"></div></div>
+</main><footer id="footer" class="footer"></footer>
+<script src="../data/stations.js"></script>
+<script src="../data/trains.js"></script>
+<script src="../data/demo-seats.js"></script>
+<script src="../js/services/storage-service.js"></script>
+<script src="../js/services/train-service.js"></script>
+<script src="../js/services/booking-service.js"></script>
+<script src="../js/services/auth-service.js"></script>
+<script src="../js/validation.js"></script>
+<script src="../js/app.js"></script>
+<script src="../js/navigation.js"></script>
+<script src="../js/train-search.js"></script>
+</body></html>

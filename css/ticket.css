@@ -1,0 +1,23 @@
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px}.tools select{max-width:420px}
+.ticket{background:#fff;max-width:760px;margin:0 auto;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(11,58,117,.15);border-top:10px solid var(--blue)}
+.tk-head{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;border-bottom:2px dashed var(--line)}
+.tk-head b{font-size:1.3rem;color:var(--blue)}.tk-head small{display:block;color:var(--muted)}
+.tk-ids{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:16px 22px;background:#f5f8fc}
+.ticket small{color:var(--muted);font-size:.78rem;display:block}.tk-ids b{font-family:Consolas,monospace}
+.tk-route{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;padding:20px 22px 8px;align-items:center}
+.tk-route b{display:block;font-size:1.15rem}.tk-route span{font-size:1.5rem;font-weight:700;color:var(--blue2)}
+.tk-route>div:last-child{text-align:right}.tk-train{text-align:center}.tk-train b{font-size:1.1rem}.tk-train span{font-size:.9rem;color:var(--muted);font-weight:400}
+.tk-train i{display:block;height:2px;background:var(--line);margin-top:6px}
+.tk-date{padding:4px 22px 14px}.tk-date b{font-size:1.05rem}
+.tk-table{width:calc(100% - 44px);margin:0 22px;border-collapse:collapse;font-size:.95rem}
+.tk-table th,.tk-table td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}.tk-table th{color:var(--muted);font-size:.8rem}
+.tk-foot{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;gap:16px}
+.tk-fare b{font-size:1.8rem;display:block}.tk-fare span{font-size:.85rem;color:var(--muted)}
+.qr{width:96px;height:96px;fill:#111;flex:none}
+.tk-note{padding:10px 22px 18px;color:#a12e30;font-size:.85rem;font-weight:600}
+@media (max-width:600px){.tk-ids,.tk-route{grid-template-columns:1fr}.tk-route>div:last-child{text-align:left}.tk-table{font-size:.85rem}}
+@media print{
+ .nav,.footer,.no-print,.page>h1,.toast{display:none!important}
+ body{background:#fff}.page{padding:0}
+ .ticket{box-shadow:none;border:1px solid #333;max-width:none;break-inside:avoid}
+}
